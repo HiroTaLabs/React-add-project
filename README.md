@@ -72,6 +72,3 @@ The artwork included with this practice project was generated using AI. The imag
 - Navigation is view-state based; there are no separate routes or shareable project URLs.
 - The Cancel button is not currently included in the add-project form.
 - There is no backend, automated test suite, or production deployment setup.
-
-
-
