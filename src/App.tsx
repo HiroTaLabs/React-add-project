@@ -1,11 +1,11 @@
 import { useState } from 'react'
 
 import './App.css'
-import SideBar from './SideBar/SideBar';
-import Content from './Content/Content';
-import From from './Form/From'
-import ProjectDetails from './ProjectDetails/ProjectDetails'
-import Dialog, { type DialogSituation } from './Dialog/Dialog'
+import SideBar from './components/SideBar/SideBar';
+import Content from './components/Content/Content';
+import From from './components/Form/From'
+import ProjectDetails from './components/ProjectDetails/ProjectDetails'
+import Dialog, { type DialogSituation } from './components/Dialog/Dialog'
 
 export type Page = 'projects' | 'add-project' | 'project-details'
 
